@@ -1,3 +1,4 @@
 # Godot 에디터 캐시 (올릴 필요 없음)
 .godot/
 *.import
+*.uid
